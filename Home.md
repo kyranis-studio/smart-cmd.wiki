@@ -37,7 +37,9 @@ Let's suppose you wanna make command line to copy a file to a destination
  6. Terminal Style
 
 **Documentation:**
+
 ###tree
+
  1. command.sytaxTree(object) // define the syntax of your commands
 sytaxTree Object:
 	 - Command : nested object with the name of commands 
