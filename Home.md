@@ -175,14 +175,15 @@ ctrl+c to quit
    
 ### Style Log
 
-   6. setStyle(message,styles)
+   6. setStyle(message,styles) return the styled string
  - message : string
  - style:array of string //see [chalk style](https://github.com/chalk/chalk#styles)
 
    set style to console.log output this function use  [chalk](https://github.com/chalk/chalk) to style the output see [style](https://github.com/chalk/chalk#styles) section you can use color bgcolor an modifier function
    
 		   const {setStyle}=require("smart-cmd")
-		   console.log(setStyle("hello world",['green','bold']))
+                   var styledText = setStyle("hello world",['green','bold'])
+		   console.log(styledText)
 
 **Examples without command:**
 
