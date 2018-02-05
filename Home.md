@@ -31,10 +31,10 @@ Let's suppose you wanna make command line to copy a file to a destination
 # Index
  1. [Syntax Tree](#syntax-tree)
  2. [Add Type](#add-type)
- 3. Override Type
- 4. Override Error
- 5. Terminal
- 6. Terminal Style
+ 3. [Override Type](#override-type)
+ 4. [Override Error](#override-error)
+ 5. [Terminal](#terminal)
+ 6. [Terminal Style](#terminal-style)
 
 **Documentation:**
 
@@ -70,6 +70,8 @@ sytaxTree Object:
 	  }
 	})
  	 
+### Override Type
+
   3. command.overrideType(callback) : return a boolean
   override pre existed type
 	 - type_name : string
@@ -84,6 +86,8 @@ sytaxTree Object:
 	  }
 	})
 	
+### Override Error
+
   4. command.overrideError(errorCode,callback)
 	  - errorCode: a number
 	  - callback
@@ -102,6 +106,9 @@ UNEXPECTED_ARGUMENTS=6
 	command.overrideError(errCode.MISSING_INPUT,function(error){
 		console.log("missing input")
 	})
+
+### Terminal
+
   5. terminal
     
   -------
@@ -166,6 +173,8 @@ ctrl+c to quit
   	
    **terminal.exit()** 
    
+### Terminal Style
+
    6. setStyle(message,styles)
  - message : string
  - style:array of string //see [chalk style](https://github.com/chalk/chalk#styles)
