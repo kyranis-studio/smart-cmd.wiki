@@ -38,7 +38,7 @@ Let's suppose you wanna make command line to copy a file to a destination
 
 **Documentation:**
 
-###tree
+### tree
 
  1. command.sytaxTree(object) // define the syntax of your commands
 sytaxTree Object:
