@@ -29,7 +29,7 @@ Let's suppose you wanna make command line to copy a file to a destination
 ------
  	run node app.js myfile.txt /home/username
 # Index
- 1. Sytax Tree
+ 1. [Syntax Tree](#tree)
  2. Add Type
  3. Override Type
  4. Override Error
@@ -37,6 +37,7 @@ Let's suppose you wanna make command line to copy a file to a destination
  6. Terminal Style
 
 **Documentation:**
+###tree
  1. command.sytaxTree(object) // define the syntax of your commands
 sytaxTree Object:
 	 - Command : nested object with the name of commands 
