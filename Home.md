@@ -30,7 +30,7 @@ Let's suppose you wanna make command line to copy a file to a destination
  	run node app.js myfile.txt /home/username
 # Index
  1. [Syntax Tree](#syntax-tree)
- 2. Add Type
+ 2. [Add Type](#add-type)
  3. Override Type
  4. Override Error
  5. Terminal
@@ -51,7 +51,8 @@ sytaxTree Object:
 		 - label:string describe the variable shown in error message like if 	you have    variable userName the label should be user_name if omited it will be generated from the variable name
 	 - $FN:the function to execute
 	 - $FLAGS:array of flag send to the function exemple : [-force,-f]
- 
+ ### Add Type
+
   2. command.addType(type_name,callback) : return a boolean
   
 	 - type_name : string
