@@ -34,7 +34,7 @@ Let's suppose you wanna make command line to copy a file to a destination
  3. [Override Type](#override-type)
  4. [Override Error](#override-error)
  5. [Terminal](#terminal)
- 6. [Terminal Style](#terminal-style)
+ 6. [Style Log](#style-log)
 
 **Documentation:**
 
@@ -173,7 +173,7 @@ ctrl+c to quit
   	
    **terminal.exit()** 
    
-### Terminal Style
+### Style Log
 
    6. setStyle(message,styles)
  - message : string
