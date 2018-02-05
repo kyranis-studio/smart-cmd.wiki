@@ -29,15 +29,14 @@ Let's suppose you wanna make command line to copy a file to a destination
 ------
  	run node app.js myfile.txt /home/username
 # Index
- 1. [Sytax Tree](#sytax-tree)
- 2. [Add Type](#add-type)
- 3. [Override Type](#override-type)
- 4. [Override Error](#override-error)
- 5. [Terminal](#terminal)
- 6. [Terminal Style](#terminal-style)
+ 1. Sytax Tree
+ 2. Add Type
+ 3. Override Type
+ 4. Override Error
+ 5. Terminal
+ 6. Terminal Style
 
 **Documentation:**
-<div id="sytax-tree"></div>	
  1. command.sytaxTree(object) // define the syntax of your commands
 sytaxTree Object:
 	 - Command : nested object with the name of commands 
@@ -49,7 +48,7 @@ sytaxTree Object:
 		 - label:string describe the variable shown in error message like if 	you have    variable userName the label should be user_name if omited it will be generated from the variable name
 	 - $FN:the function to execute
 	 - $FLAGS:array of flag send to the function exemple : [-force,-f]
- <div id="add-type"></div>
+ 
   2. command.addType(type_name,callback) : return a boolean
   
 	 - type_name : string
@@ -66,8 +65,7 @@ sytaxTree Object:
 	    return false
 	  }
 	})
-  <div id="override-type"></div>
-  
+ 	 
   3. command.overrideType(callback) : return a boolean
   override pre existed type
 	 - type_name : string
@@ -81,7 +79,7 @@ sytaxTree Object:
 	    return false
 	  }
 	})
-  <div id="override-error"></div>
+	
   4. command.overrideError(errorCode,callback)
 	  - errorCode: a number
 	  - callback
@@ -100,7 +98,6 @@ UNEXPECTED_ARGUMENTS=6
 	command.overrideError(errCode.MISSING_INPUT,function(error){
 		console.log("missing input")
 	})
-	  <div id="terminal"></div>
   5. terminal
     
   -------
@@ -164,7 +161,7 @@ ctrl+c to quit
 		})// this callback prin Quit with red color when closing the terminal
   	
    **terminal.exit()** 
-     <div id="terminal-style"></div>
+   
    6. setStyle(message,styles)
  - message : string
  - style:array of string //see [chalk style](https://github.com/chalk/chalk#styles)
