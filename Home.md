@@ -155,7 +155,8 @@ ctrl+c to quit
 		})// this callback prin Quit with red color when closing the terminal
   	
    **terminal.exit()** 
-   setStyle(message,styles)
+   
+   6. setStyle(message,styles)
  - message : string
  - style:array of string //see [chalk style](https://github.com/chalk/chalk#styles)
 
@@ -367,4 +368,6 @@ const { command } = require("smart-cmd")
 ----
 	//console.log()
 	myfolder ['-f']
+
+
 
