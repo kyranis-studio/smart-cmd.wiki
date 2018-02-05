@@ -36,6 +36,7 @@ Let's suppose you wanna make command line to copy a file to a destination
  4. [Override Error](#override-error)
  5. [Terminal](#terminal)
  6. [Style Log](#style-log)
+ 7. [Exemples](#exemples)
 
 **Documentation:**
 
@@ -185,6 +186,8 @@ ctrl+c to quit
 		   const {setStyle}=require("smart-cmd")
            var styledText = setStyle("hello world",['green','bold'])
 		   console.log(styledText)
+
+### Exemples
 
 **Examples without command:**
 
